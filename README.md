@@ -91,13 +91,13 @@ Refyne is free and open source. If it helped you, you can support its developmen
 
 ## Hire me
 
-Need help polishing your site? I offer Refyne polish as a service:
+Need help polishing your site? I offer professional UI polish as a service, using Refyne.
 
-- Basic — 1 page polish — ৳2,000
-- Standard — Full site polish — ৳5,000
-- Premium — Full site + audit report + short video — ৳10,000
+I turn AI-looking or template-like sites into a clean, professional, human-made design — without changing your features or content. All at an affordable price.
 
-Contact me at [codeghorstudio.com](https://codeghorstudio.com) to get started. 50% advance to start, 50% on delivery.
+I also build any type of website — business, e-commerce, portfolio, landing page, blog, web application, and more.
+
+Contact me at [codeghorstudio.com](https://codeghorstudio.com) to discuss your project and get a quote.
 
 ## License
 

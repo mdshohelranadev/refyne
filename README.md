@@ -2,8 +2,6 @@
 
 Refyne is a Claude skill that turns vibe-coded, template-looking UI into a considered design. It works for any website, in any language, and with any agent that can read Markdown and run Node.js. It keeps your features, section order, and real information, and changes only how the screen looks and reads.
 
-Inspired by unslop by Damir Sokolovsky (CC BY 4.0). The code, wording, and structure here are written from scratch.
-
 ## What it does
 
 - **Audit.** Finds common signs of template-looking UI: gradients, glow, emoji, exclamation marks, hype words in English and Bangla, placeholder images, bouncing motion, and default purple palettes. Add your own banned words with a rules file.

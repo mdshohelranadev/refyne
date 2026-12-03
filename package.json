@@ -7,7 +7,7 @@
   "type": "module",
   "engines": { "node": ">=18" },
   "scripts": {
-    "test": "node --test test/audit.test.mjs"
+    "test": "node --test spec/audit.spec.mjs spec/tools.spec.mjs"
   },
   "keywords": ["claude", "skill", "ui", "design", "refyne"]
 }

@@ -1,5 +1,7 @@
 node_modules/
 *.mp4
-refyne-snapshot/
-refyne-story.mp4
+*.json.refyne
+refyne-capture/
+refyne-report.md
+refyne-*.json
 .DS_Store

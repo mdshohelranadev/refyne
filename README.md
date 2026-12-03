@@ -83,6 +83,22 @@ npm test
 - Capture and video depend on the page loading in a browser.
 - Image generation calls an endpoint you configure through `REFYNE_IMAGE_URL` and `REFYNE_IMAGE_KEY`. No provider keys are included.
 
+## Support Refyne
+
+Refyne is free and open source. If it helped you, you can support its development:
+
+[Buy Me a Coffee — mdshohelra9](https://buymeacoffee.com/mdshohelra9)
+
+## Hire me
+
+Need help polishing your site? I offer Refyne polish as a service:
+
+- Basic — 1 page polish — ৳2,000
+- Standard — Full site polish — ৳5,000
+- Premium — Full site + audit report + short video — ৳10,000
+
+Contact me at [codeghorstudio.com](https://codeghorstudio.com) to get started. 50% advance to start, 50% on delivery.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).

@@ -1,22 +1,21 @@
-# Brand palettes
+# Example palettes
 
-Use the palette of the project being polished. Do not mix palettes on one screen.
+Use the palette of the project being polished. Do not mix palettes on one screen. These are examples only — replace them with your own brand.
 
-## Gigsterra
+## Example 1 — blue marketplace
 
 - Accent: bright blue #0865FE, used sparingly
 - Headings and main text: black #1F1F1F
 - Backgrounds: white / very light grey
-- Light theme only. No green, no gradients, no dark sections.
+- Light theme only. No gradients, no dark sections.
 
-## Ekota Youth Forum Bangladesh
+## Example 2 — green / red organisation
 
 - Green #009944 and red #E61C24
 - Warm, grounded, sincere volunteer organisation
-- Bangla copy stays Bangla
-- Hero uses the real blood-donation camp photo
+- Keep the organisation's own language and use its real hero photo
 
-## Order Admin Panel
+## Example 3 — admin panel
 
 - Light navbar, grouped sidebar
 - Professional English, SVG / Material icons only

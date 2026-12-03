@@ -22,10 +22,10 @@ Use it when a site looks vibecoded or generic, and you want it to look like a re
 
 - Light theme only, white / very light grey backgrounds
 - Mobile-responsive first, desktop also responsive
-- **Gigsterra:** bright blue `#0865FE`, black `#1F1F1F`
-- **Ekota Youth Forum Bangladesh:** green `#009944` / red `#E61C24`
+- One accent only, used sparingly
+- Keep the project's own brand as it is
 
-Fork it and change the palettes in `SKILL.md` to your own brand — the process stays the same.
+Fork it and change the palette in `references/brands.md` to your own brand — the process stays the same.
 
 ## How to use in Muse
 

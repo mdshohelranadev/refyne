@@ -1,0 +1,13 @@
+{
+  "name": "refyne",
+  "version": "0.1.0",
+  "description": "A Claude skill that polishes AI-looking, template-like UI into a considered, human-made design.",
+  "author": "Md Shohel Rana",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node --test test/audit.test.mjs"
+  },
+  "keywords": ["claude", "skill", "ui", "design", "refyne"]
+}

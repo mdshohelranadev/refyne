@@ -1,51 +1,70 @@
 # Refyne
 
-Refyne is a UI polish skill by **Md Shohel Rana**.
+Refyne is a Claude skill that turns AI-looking, template-like UI into a considered, human-made design. It keeps your features, section order, and real information. It only changes how the screen looks and reads.
 
-It turns AI-looking, template-like UI into a professional, human-made design — without changing features, section order, or real information.
+It works on dashboards, apps, and landing pages, in Next.js, React, Vue, Svelte, Tailwind, or plain HTML and CSS. It can also work on a live site when you give it a URL.
 
-Use it when a site looks vibecoded or generic, and you want it to look like a real product built by a human team.
+## What it does
 
-## What it fixes
+- **Audit.** Finds the signs of template-like UI (gradients, glow, emoji, shouty copy, placeholder images, bouncing motion, default purple palettes) and shows where each one is.
+- **Direction.** Sets a character for the product from what it is and who uses it.
+- **Passes.** Fixes spacing, colour, words, type, layout, details, images, and motion, one pass at a time.
+- **Visuals.** Prefers real product views and real photos. Image generation is optional, and it asks before every paid call.
+- **Snapshots.** Takes desktop and mobile screenshots of a page or URL.
+- **Story video.** Makes a short square video that cross-fades from the before screen to the after screen.
+- **RTL and Bangla.** Guidance for right-to-left layouts and Bengali type.
 
-- Spacing on a 4px grid, equal things at equal sizes
-- Colour: one neutral ramp, three text roles, one accent used sparingly
-- No gradients, no glow, no coloured shadows, no colour blobs
-- No emoji in the UI — one set of simple line icons
-- Plain, honest copy — no hype words, no exclamation marks, no greeting headlines
-- Type: one interface font, weights 400–600 only, sentence case
-- Layout: first screen as a whole, one primary action
-- Real photos and real data only — no invented data, no labelled placeholders
-- Quiet motion only — nothing looping or bouncy
+## Install
 
-## House rules baked in
+As a Claude Code skill, copy the skill folder into your skills directory:
 
-- Light theme only, white / very light grey backgrounds
-- Mobile-responsive first, desktop also responsive
-- One accent only, used sparingly
-- Keep the project's own brand as it is
+```bash
+git clone https://github.com/mdshohelranadev/refyne
+mkdir -p ~/.claude/skills && cp -r refyne/skills/refyne ~/.claude/skills/
+```
 
-Fork it and change the palette in `references/brands.md` to your own brand — the process stays the same.
+For a single project, copy it into that project's `.claude/skills/` folder.
 
-## How to use in Muse
+The scripts need Node.js 18 or newer. The snapshot and story scripts also need Playwright and ffmpeg:
 
-1. Clone this repo:
-   ```bash
-   git clone https://github.com/mdshohelranadev/refyne.git
-   ```
-2. Copy the folder into your Muse custom skills:
-   ```bash
-   cp -r refyne ~/workspace/custom-skills/refyne
-   ```
-3. In Muse, ask:
-   > Polish this screen with Refyne
+```bash
+npm i -D playwright
+npx playwright install chromium
+# ffmpeg: install from your package manager, for example: brew install ffmpeg
+```
 
-Muse will look at the screen first, decide its character, pick one rich moment, then fix spacing, colour, words, type, layout, images, and motion — in that order.
+## Use
 
-## How to use in other agents
+Ask in your own words:
 
-Copy `SKILL.md` into your agent's skills folder and ask it to follow it. The file is plain Markdown and does not depend on any tool.
+```
+Polish this screen with Refyne
+Refine the hero of https://example.com
+Refyne my landing page and make a short video I can post
+```
+
+Or run the scripts directly:
+
+```bash
+node skills/refyne/scripts/audit.mjs src/          # find the signs
+node skills/refyne/scripts/snapshot.mjs http://localhost:3000 shots/
+node skills/refyne/scripts/story.mjs before.html after.html story.mp4
+```
+
+Add `--strict` to `audit.mjs` to exit with code 1 when anything is found, which is useful in CI.
+
+## Test
+
+```bash
+npm test
+```
+
+## Limits
+
+- The audit looks at patterns in source code. It cannot judge taste, so the design passes still need a person's review.
+- Story video and snapshots need a real browser and ffmpeg, and they depend on the page loading.
+- Image generation calls an endpoint you configure. Refyne does not ship with any image provider keys.
 
 ## License
 
-MIT — see [LICENSE](LICENSE). Free to use, fork, and adapt. Credit is appreciated but not required.
+MIT. See [LICENSE](LICENSE).

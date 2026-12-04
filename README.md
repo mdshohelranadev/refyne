@@ -1,17 +1,51 @@
-# Refyne
+# Refyne — Humanizing AI-Generated Websites
 
-Refyne is a Claude skill that turns vibe-coded, template-looking UI into a considered design. It works for any website, in any language, and with any agent that can read Markdown and run Node.js. It keeps your features, section order, and real information, and changes only how the screen looks and reads.
+Refyne is an expert Website / UI Design Anti-Slop skill. It turns generic,
+AI-generated interfaces into authentic, distinctive, human-quality designs —
+the kind that look like an experienced human designer made them, with
+intentional decisions and a visual personality of their own.
+
+It works for any website, in English, Bangla, and right-to-left scripts, and
+with any agent that can read Markdown and run Node.js. It keeps your
+features, section order, brand identity, and real information, and changes
+only how the screen looks and reads.
 
 ## What it does
 
-- **Audit.** Finds common signs of template-looking UI: gradients, glow, emoji, exclamation marks, hype words in English and Bangla, placeholder images, bouncing motion, and default purple palettes. Add your own banned words with a rules file.
-- **Paths.** Polish a screen, leave a good screen alone with small suggestions, ask for a brief first, or run a dry-run report.
-- **Passes.** Spacing, colour, words, type, layout, details, images, and motion, one pass at a time. Each pass can be a git commit, so any step can be undone.
-- **Language.** Keeps copy in its own language. Bangla font and line height guidance. Right-to-left layout guide.
-- **Capture.** Desktop and mobile screenshots, in light and dark, of a page or a URL.
-- **Report.** Compares the audit before and after, and writes a Markdown report.
-- **Visuals.** Prefers real product views and photos. Image generation is optional and asks before every paid call.
-- **Short video.** A square before/after clip with a cross-fade.
+- **Audit.** Finds AI design slop in source: gradients, glassmorphism,
+  glow, default purple palettes, emoji, hype words in English and Bangla,
+  generic hero phrases, generic CTAs, decorative blobs, AI illustrations,
+  bouncing motion, placeholder images, overused rounding, and badge
+  excess. Add your own banned words with a rules file.
+- **Visual audit.** Renders the page in a browser and measures what it
+  actually looks like: sections, cards, headings, images without alt text,
+  and horizontal overflow at mobile, tablet, and desktop widths.
+- **Visual direction.** Chooses ONE direction per site from 12 archetypes
+  (editorial, spec sheet, shopfront, workshop, ledger, gallery, classroom,
+  noticeboard, counter, stage, field notes, instrument) — never the same
+  minimalist template for every site.
+- **Industry design.** 12 industries with distinct design languages: SaaS,
+  Dashboard, E-commerce, Corporate, Agency, Portfolio, Blog, News Portal,
+  Education, Landing Page, Personal Website, Web Applications.
+- **English typography.** Pairing, scale, line height 1.5–1.6, hierarchy,
+  65–75 character content width.
+- **Bangla typography.** Hind Siliguri, Noto Sans Bengali, Noto Serif
+  Bengali; line height 1.7–1.9; juktakkhor, kar-phala, mixed Bangla +
+  English, numerals, mobile wrapping. Bangla is LTR — never mirrored.
+- **Responsive + accessibility.** Breakpoints 390 / 768 / 1024 / 1440,
+  overflow checks, 44px touch targets, WCAG contrast checking (4.5:1),
+  focus states, semantic HTML.
+- **Capture.** Desktop, tablet, and mobile screenshots, in light and dark,
+  with an optional full-page flag — for before/after verification.
+- **Report.** Compares the audit before and after, with visual and
+  accessibility summaries, and writes a Markdown report.
+
+## What it does NOT do
+
+Refyne only refines website and UI design. It does not do general writing
+improvement, blog or article rewriting, SEO, content generation, image
+generation, or promo videos. If you ask for one of those, it will say so
+and offer the closest design task instead.
 
 ## Install
 
@@ -33,12 +67,11 @@ Known folders: `~/.claude/skills` (Claude Code), `~/.agents/skills` (Codex), `~/
 
 ### Optional tools
 
-Capture and video need a browser and ffmpeg:
+Capture and visual audit need a browser:
 
 ```bash
 npm i -D playwright
 npx playwright install chromium
-# ffmpeg: install from your package manager, for example brew install ffmpeg
 ```
 
 Node.js 18 or newer is required.
@@ -51,17 +84,19 @@ Ask in your own words:
 Polish this screen with Refyne
 Refine the hero of https://example.com
 Refyne my Bangla landing page, keep the copy as it is
-Refyne my landing page and make a short clip I can post
+Refyne my dashboard — it looks like a generic template
 ```
 
 Or run the tools directly:
 
 ```bash
 node tools/audit.mjs src/ --json > before.json
+node tools/audit.mjs src/ --industry
 node tools/audit.mjs src/ --rules refyne.rules.json --strict
-node tools/capture.mjs http://localhost:3000 shots/ --dark
+node tools/visual-audit.mjs http://localhost:3000 --json
+node tools/capture.mjs http://localhost:3000 shots/ --dark --full
+node tools/contrast.mjs "#18181b" "#ffffff"
 node tools/report.mjs before.json after.json > report.md
-node tools/reel.mjs before.html after.html reel.mp4
 ```
 
 A rules file looks like this:
@@ -69,6 +104,18 @@ A rules file looks like this:
 ```json
 { "banned": ["ultimate", "best-in-class"] }
 ```
+
+## Guides
+
+- `guides/signs.md` — 30 signs of AI design slop, with the Context rule
+- `guides/visual-direction.md` — 12 direction archetypes, how to pick one
+- `guides/english-typography.md` — pairing, scale, hierarchy, readability
+- `guides/bangla-typography.md` — fonts, line height, juktakkhor, mixed text
+- `guides/industries.md` — design language for 12 industries
+- `guides/spacing-and-colour.md` — spacing scale, one-accent colour rule
+- `guides/mirrored-layouts.md` — RTL layouts (Arabic, Hebrew, Urdu, Persian)
+- `guides/accessibility.md` — contrast, focus, keyboard, touch targets
+- `guides/responsive.md` — breakpoints, overflow, mobile checks
 
 ## Test
 
@@ -79,9 +126,9 @@ npm test
 ## Limits
 
 - The audit reads patterns in source. It cannot judge taste, so a person should still review the design.
-- Accessibility checks are limited to what the guides say. There is no automatic contrast check yet.
-- Capture and video depend on the page loading in a browser.
-- Image generation calls an endpoint you configure through `REFYNE_IMAGE_URL` and `REFYNE_IMAGE_KEY`. No provider keys are included.
+- Visual audit and capture depend on the page loading in a browser, and need Playwright installed.
+- Contrast checking covers text on a solid background. It does not check text over images.
+- Bangla copy should be checked by a native speaker before publishing.
 
 ## Support Refyne
 

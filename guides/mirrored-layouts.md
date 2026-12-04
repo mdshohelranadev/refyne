@@ -1,8 +1,17 @@
-# Right-to-left and Bangla
+# Right-to-left layouts
 
-Read this when the content is in an RTL language (Arabic, Hebrew, Urdu, Persian) or when the layout must mirror.
+Read this when the content is in an RTL language: **Arabic, Hebrew, Urdu,
+or Persian**. Those are the languages that mirror.
 
-## Set the direction
+## Bangla is NOT RTL
+
+Bangla is a left-to-right (LTR) language. Do **not** mirror Bangla layouts,
+do not put `dir="rtl"` on Bangla content, and do not apply any rule in this
+file to Bangla. Bangla typography has its own rules — see
+`guides/bangla-typography.md` (fonts, line height 1.7–1.9, juktakkhor,
+mixed Bangla + English, mobile wrapping).
+
+## Set the direction (RTL languages only)
 
 - Put `dir="rtl"` on `<html>` (or the container) and `lang` with the real language code, such as `lang="ar"`.
 - Do not hard-code `left` and `right`. Use logical properties: `margin-inline-start`, `padding-inline-end`, `inset-inline-start`, `border-inline-end`.
@@ -20,8 +29,8 @@ Read this when the content is in an RTL language (Arabic, Hebrew, Urdu, Persian)
 
 ## Type and line height
 
-- Use a font with full script coverage. Examples: Noto Sans Arabic for Arabic, Noto Sans Bengali for Bangla.
-- Bangla and Arabic need more line height than Latin, usually 1.6 to 1.8 for body text. Check that vowel marks are not clipped.
+- Use a font with full script coverage. Example: Noto Sans Arabic for Arabic.
+- Arabic needs more line height than Latin, usually 1.6 to 1.8 for body text. Check that vowel marks are not clipped.
 - Do not use italic for emphasis. Most of these scripts have no true italic.
 
 ## Check

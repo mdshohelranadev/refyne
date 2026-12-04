@@ -1,6 +1,8 @@
 {
-  "name": "refyne",
-  "description": "Polishes AI-looking, template-like UI into a considered, human-made design",
-  "author": { "name": "Md Shohel Rana" },
-  "license": "MIT"
+  "author": {
+    "name": "Md Shohel Rana"
+  },
+  "description": "Refyne — Humanizing AI-Generated Websites. An expert Website/UI Design Anti-Slop skill that turns generic AI-generated interfaces into authentic, distinctive, human-quality designs, in English and Bangla.",
+  "license": "MIT",
+  "name": "refyne"
 }

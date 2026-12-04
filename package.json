@@ -1,13 +1,25 @@
 {
-  "name": "refyne",
-  "version": "0.1.0",
-  "description": "A Claude skill that polishes AI-looking, template-like UI into a considered, human-made design.",
   "author": "Md Shohel Rana",
-  "license": "MIT",
-  "type": "module",
-  "engines": { "node": ">=18" },
-  "scripts": {
-    "test": "node --test spec/audit.spec.mjs spec/tools.spec.mjs"
+  "description": "Refyne — Humanizing AI-Generated Websites. An expert Website/UI Design Anti-Slop skill that turns generic AI-generated interfaces into authentic, distinctive, human-quality designs.",
+  "engines": {
+    "node": ">=18"
   },
-  "keywords": ["claude", "skill", "ui", "design", "refyne"]
+  "keywords": [
+    "claude",
+    "skill",
+    "ui",
+    "design",
+    "refyne",
+    "anti-slop",
+    "bangla",
+    "typography",
+    "accessibility"
+  ],
+  "license": "MIT",
+  "name": "refyne",
+  "scripts": {
+    "test": "node --test spec/*.spec.mjs"
+  },
+  "type": "module",
+  "version": "0.2.0"
 }

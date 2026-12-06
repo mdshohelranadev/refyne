@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Refyne — Humanizing AI-Generated Websites | Claude Code UI Skill</title>
+  <meta name="description" content="Refyne is a free, open-source Claude Code skill that removes AI slop from websites and UI. It audits your site, picks a visual direction, and refines it pass by pass until it looks human-designed — in English and Bangla.">
+  <meta name="keywords" content="Refyne, Refyne skill, Refyne GitHub, Claude Code skill, AI slop, anti-slop, UI design skill, website polish, humanize AI website, Bangla website design">
+  <meta name="author" content="Md Shohel Rana">
+  <link rel="canonical" href="https://mdshohelranadev.github.io/refyne/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Refyne — Humanizing AI-Generated Websites">
+  <meta property="og:description" content="A Claude Code skill that turns generic, AI-generated interfaces into authentic, distinctive, human-quality designs.">
+  <meta property="og:url" content="https://mdshohelranadev.github.io/refyne/">
+  <meta property="og:image" content="https://mdshohelranadev.github.io/refyne/before-after.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Refyne",
+    "applicationCategory": "DeveloperApplication",
+    "operatingSystem": "Any",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "author": { "@type": "Person", "name": "Md Shohel Rana" },
+    "description": "A Claude Code skill that removes AI slop from websites and UI, turning generic AI-generated interfaces into authentic, human-quality designs.",
+    "codeRepository": "https://github.com/mdshohelranadev/refyne",
+    "license": "https://github.com/mdshohelranadev/refyne/blob/main/LICENSE"
+  }
+  </script>
+  <style>
+    :root { --blue: #0865fe; --ink: #1f1f1f; --muted: #52525b; --line: #e4e4e7; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: #fff; line-height: 1.6; }
+    .wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+    header { padding: 72px 0 32px; border-bottom: 1px solid var(--line); }
+    h1 { font-size: 40px; line-height: 1.2; margin: 0 0 16px; letter-spacing: -0.02em; }
+    h2 { font-size: 24px; margin: 48px 0 12px; }
+    p { margin: 0 0 16px; }
+    .lede { font-size: 18px; color: var(--muted); max-width: 640px; }
+    .btn { display: inline-block; background: var(--blue); color: #fff; text-decoration: none; padding: 12px 20px; border-radius: 8px; font-size: 16px; margin: 8px 12px 8px 0; }
+    .btn.ghost { background: #fff; color: var(--ink); border: 1px solid var(--line); }
+    pre { background: #fafafa; border: 1px solid var(--line); border-radius: 8px; padding: 16px; overflow-x: auto; font-size: 14px; }
+    code { font-size: 0.92em; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    figure { margin: 24px 0; }
+    figure img { width: 100%; height: auto; border: 1px solid var(--line); border-radius: 12px; display: block; }
+    figcaption { color: var(--muted); font-size: 14px; margin-top: 8px; }
+    footer { border-top: 1px solid var(--line); margin-top: 64px; padding: 24px 0 48px; color: var(--muted); font-size: 14px; }
+    footer a { color: var(--blue); }
+    @media (max-width: 640px) { h1 { font-size: 30px; } header { padding-top: 48px; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Refyne — Humanizing AI-Generated Websites</h1>
+      <p class="lede">Refyne is a free, open-source Claude Code skill that removes AI slop from websites and UI. It audits your site, picks a visual direction, and refines it pass by pass — until it looks like an experienced human designer made it.</p>
+      <p>
+        <a class="btn" href="https://github.com/mdshohelranadev/refyne">Get Refyne on GitHub</a>
+        <a class="btn ghost" href="https://buymeacoffee.com/mdshohelra9">Support Refyne</a>
+      </p>
+    </header>
+
+    <main>
+      <h2>Before &amp; After</h2>
+      <figure>
+        <img src="before-after.jpg" alt="Refyne before and after: a template-like page with a purple gradient hero, emoji, and hype words, refined into a flat, clear, human-made design" width="1200" height="1613">
+        <figcaption>The same page, before and after Refyne.</figcaption>
+      </figure>
+
+      <h2>What Refyne does</h2>
+      <ul>
+        <li><strong>Audit.</strong> Finds AI design slop in source: gradients, glassmorphism, glow, default purple palettes, emoji, hype words in English and Bangla, generic heroes, and more.</li>
+        <li><strong>Visual audit.</strong> Renders the page in a browser and measures sections, cards, headings, images without alt text, and horizontal overflow.</li>
+        <li><strong>Visual direction.</strong> Chooses ONE direction per site from 12 archetypes — never the same minimalist template for every site.</li>
+        <li><strong>Industry design.</strong> 12 industries with distinct design languages: SaaS, Dashboard, E-commerce, Corporate, Agency, Portfolio, Blog, News Portal, Education, Landing Page, Personal Website, Web Applications.</li>
+        <li><strong>English &amp; Bangla typography.</strong> Pairing, scale, and hierarchy for English; Hind Siliguri and Noto Bengali fonts, juktakkhor, and mixed Bangla + English for Bangla.</li>
+        <li><strong>Responsive &amp; accessible.</strong> Breakpoints 390 / 768 / 1024 / 1440, overflow checks, 44px touch targets, and WCAG contrast checking.</li>
+        <li><strong>Report.</strong> Compares the audit before and after and writes a Markdown report — with proof, not just taste.</li>
+      </ul>
+
+      <h2>Install</h2>
+      <pre><code>git clone https://github.com/mdshohelranadev/refyne
+cd refyne
+sh install.sh</code></pre>
+      <p>Works with Claude Code, Codex, and Google Antigravity. Node.js 18 or newer is required.</p>
+
+      <h2>Frequently asked questions</h2>
+      <p><strong>What is Refyne?</strong><br>Refyne is a free, open-source Claude Code skill that removes AI slop from websites and UI design.</p>
+      <p><strong>Does Refyne work for Bangla websites?</strong><br>Yes. Refyne has a dedicated Bangla typography guide, with proper fonts, line height, juktakkhor, and mixed Bangla + English text.</p>
+      <p><strong>Is Refyne the same as Unslop?</strong><br>No. Refyne is a separate skill, written from scratch by Md Shohel Rana. It adds an automated audit tool, visual audit, WCAG contrast checking, 12 industry-specific design languages, and Bangla typography support.</p>
+      <p><strong>Can Refyne check my site before and after?</strong><br>Yes. Run the audit tool before and after, capture screenshots, and compare with the report tool. See the <a href="https://github.com/mdshohelranadev/refyne">README on GitHub</a>.</p>
+    </main>
+
+    <footer>
+      <p>Refyne is free and open source (MIT) by <strong>Md Shohel Rana</strong>. Need a site polished? <a href="https://codeghorstudio.com">Hire me — codeghorstudio.com</a>.</p>
+    </footer>
+  </div>
+</body>
+</html>

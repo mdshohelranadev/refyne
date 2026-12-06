@@ -1,14 +1,28 @@
 # Refyne — Humanizing AI-Generated Websites
 
-Refyne is an expert Website / UI Design Anti-Slop skill. It turns generic,
+Refyne is a Claude Code skill for removing AI slop from websites and UI.
+It is an expert Website / UI Design Anti-Slop skill: it turns generic,
 AI-generated interfaces into authentic, distinctive, human-quality designs —
 the kind that look like an experienced human designer made them, with
 intentional decisions and a visual personality of their own.
 
-It works for any website, in English, Bangla, and right-to-left scripts, and
-with any agent that can read Markdown and run Node.js. It keeps your
-features, section order, brand identity, and real information, and changes
-only how the screen looks and reads.
+Refyne works with Claude Code, Codex, and Google Antigravity, and with any
+agent that can read Markdown and run Node.js. It works for any website, in
+English, Bangla, and right-to-left scripts. It keeps your features, section
+order, brand identity, and real information, and changes only how the
+screen looks and reads — so an AI-generated website stops looking
+AI-generated.
+
+Website: https://mdshohelranadev.github.io/refyne/
+
+## Before & After
+
+![Refyne before and after: a template-like page with a purple gradient hero, emoji, and hype words, refined into a flat, clear, human-made design](docs/before-after.jpg)
+
+The same page, before and after Refyne. Screenshots are from the sample
+fixtures (`fixtures/template-page.html` and
+`fixtures/template-page-after.html`) — run `node tools/capture.mjs` on
+your own page to make your own.
 
 ## What it does
 
@@ -129,6 +143,31 @@ npm test
 - Visual audit and capture depend on the page loading in a browser, and need Playwright installed.
 - Contrast checking covers text on a solid background. It does not check text over images.
 - Bangla copy should be checked by a native speaker before publishing.
+
+## FAQ
+
+**What is Refyne?**
+Refyne is a free, open-source Claude Code skill that removes AI slop from
+websites and UI design. It audits a site, picks a visual direction, and
+refines it pass by pass until it looks human-designed.
+
+**How do I install Refyne in Claude Code?**
+Clone the repo and run `sh install.sh`, or copy the `refyne` folder into
+`~/.claude/skills`. See [Install](#install).
+
+**Does Refyne work for Bangla websites?**
+Yes. Refyne has a dedicated Bangla typography guide — Hind Siliguri, Noto
+Sans Bengali, Noto Serif Bengali, line height 1.7–1.9, juktakkhor, and
+mixed Bangla + English text. Bangla is LTR and is never mirrored.
+
+**Is Refyne the same as Unslop?**
+No. Refyne is a separate skill, written from scratch by Md Shohel Rana.
+It adds an automated audit tool, visual audit, WCAG contrast checking,
+12 industry-specific design languages, and Bangla typography support.
+
+**Can Refyne check my site before and after?**
+Yes. Run `node tools/audit.mjs` before and after, capture screenshots
+with `node tools/capture.mjs`, and compare with `node tools/report.mjs`.
 
 ## Support Refyne
 
